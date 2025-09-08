@@ -1,3 +1,4 @@
 # My git activities
 
-![Depi](depiEN.png)
+<img src="depiEN.png" alt="Diagram" width="400"/>
+
